@@ -4,7 +4,8 @@ Welcome to our fitness tracker website, where your journey to a healthier, more 
 # actors/roles 
 ## who are the actors of our website?
 1. user
-2. nutritionists 
+2. nutritionists
+3. fitness experts  
 
 
 

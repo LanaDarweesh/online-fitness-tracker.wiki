@@ -1,9 +1,9 @@
 # Introduction 
-Welcome to our fitness tracker website, where your journey to a healthier, more active lifestyle begins. Our platform offers a comprehensive suite of tools designed to help you track and optimize your fitness journey with ease and precision. Whether you're a seasoned athlete or just starting out on your fitness journey, our user-friendly interface and advanced tracking capabilities cater to all levels of experience and fitness goals. From monitoring your daily steps and calories burned to analyze your workouts and sleep patterns, our website provides valuable insights to empower you in achieving your fitness objectives and offer dietary advice. Join our community today and take the first step towards a fitter, healthier you!
+Welcome to our fitness tracker website, where your journey to a healthier, more active lifestyle begins. Our platform offers a comprehensive suite of tools designed to help you track and optimize your fitness journey with ease and precision. Whether you're a seasoned athlete or just starting out on your fitness journey, our user-friendly interface and advanced tracking capabilities cater to all levels of experience and fitness goals. From monitoring your daily steps and calories burned to analyse your workouts and sleep patterns, our website provides valuable insights to empower you in achieving your fitness objectives and offer dietary advice. Join our community today and take the first step towards a fitter, healthier you!
 
 # Functional Requirements
 1. the user shall create account 
-2.  the user shall manege the profile 
+2.  the user shall manage the profile 
 3. the website shall records the steps ,distance ,calories burned and other fitness metrics 
 4. the user shall set fitness goals 
 5. the website shall display summaries of user fitness progress 
@@ -17,11 +17,21 @@ Welcome to our fitness tracker website, where your journey to a healthier, more 
 5. the website shall provide a pleasant and efficient interaction for users 
 
 # Constraints 
-1. 
+1. Complying with health and data protection regulations, especially regarding personal health information.
+2. Optimizing loading and response times, ensuring reliability, and minimizing downtime.
+3. Prioritizing user-friendly interfaces, responsiveness, and accessibility.
+4. Safeguarding user data privacy, implementing secure authentication, and protecting transactions.
+
 # Actors/Roles 
-1. user
-2. nutritionists
-3. fitness experts  
+1. User: Individuals who register on the platform to track activities, set goals, and access resources for their fitness journey.
+2. Nutritionists: Professionals providing nutritional guidance through articles, meal plans, and personalized consultations to support users' fitness goals.
+3. Fitness Experts: Experts in exercise science and training, offering tailored workout plans, tips, and motivational content to help users achieve their fitness objectives effectively and safely.  
+
+# Assumptions
+1. Expecting users to actively engage with tracking features and social aspects.
+2. Believing users have clear fitness goals and are motivated to achieve them.
+3. Expecting users to be comfortable with technology and have access to compatible devices.
+4. Assuming users will adhere to guidelines for exercise and dietary practices.
 
 
 

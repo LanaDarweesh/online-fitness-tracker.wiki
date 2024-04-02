@@ -3,6 +3,10 @@ Welcome to our fitness tracker website, where your journey to a healthier, more 
 
 # Use Case
 ![image](https://github.com/LanaDarweesh/online-fitness-tracker/assets/163130725/767af8ac-ff1e-47c5-8ec1-182ae803d044)
+we have three actors the user can 
+
+#Context Diagram 
+
 
 # Functional Requirements
 1. the user shall create account 

@@ -5,7 +5,7 @@ Welcome to our fitness tracker website, where your journey to a healthier, more 
 ![image](https://github.com/LanaDarweesh/online-fitness-tracker/assets/163130725/767af8ac-ff1e-47c5-8ec1-182ae803d044)
 
 
-#Context Diagram 
+# Context Diagram 
 ![image](https://github.com/LanaDarweesh/online-fitness-tracker/assets/163130725/46b98fb4-d5dc-4f9d-b06a-30a7964296fe)
 
 

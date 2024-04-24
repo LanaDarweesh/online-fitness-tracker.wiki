@@ -51,6 +51,7 @@ A fitness tracker is a wearable device or app that monitors physical activity, h
 ![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/d5bf4806-df08-41bb-9e7b-abaf03afff64)
 ![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/e439f0f9-65b0-4bb8-9c1e-be2a1003eea8)
 
+https://www.figma.com/file/BKvyWgSMY1FMiL64CCbxOJ/Untitled?type=design&node-id=0%3A1&mode=design&t=Siuam5CQhOtNXTB6-1
 ## Navigations 
 1. Homepage/Dashboard:
 Upon logging in, users are directed to the homepage or dashboard, which serves as the central hub for accessing key features and information.

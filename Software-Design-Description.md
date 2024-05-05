@@ -12,6 +12,9 @@ A fitness tracker is a wearable device or app that monitors physical activity, h
 ## Components
 ![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/9a8d3400-cbbe-4d66-8b25-af9263da4bfc)
 
+## sequnce diagram
+![image](https://github.com/LanaDarweesh/online-fitness-tracker/assets/163130725/3de316d3-7489-473f-b7f6-53467492ca82)
+
 ## Interactions
 
 # Design Patterns and Principles 
@@ -31,6 +34,7 @@ A fitness tracker is a wearable device or app that monitors physical activity, h
 ## Database schema
 ![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/b0745b09-db2b-4d6c-bc24-98cbe5d1f9d8)
 
+##sequnce diagram
 # User Interface Design
 ## Wireframes
 ![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/4a720c51-906c-4ac5-ae3d-52a5e08918c9)

@@ -5,29 +5,41 @@
 
 1. [Feathers and functionality](#Feathers-and-functionality)
 
-1. [Data input and output](#Data-input-and-output)
+* [How to login?](#How-to-login)
 
-1. [Troubleshooting and FAQs](#Troubleshooting-and-FAQs)
+* [How to sign up?](#How-to-sign-up)
 
-1. [Tips and best practices](#Tips-and-best-practices)
+* [How to add your information?](#How-to-add-your-information)
 
-1. [User permissions and security](#User-permissions-and-security)
+* [How to view the account page?](#How-to-view-the-account-page)
 
-1. [Support and contact information](#Support-and-contact-information)
+* [How to view the menu?](#How-to-view-the-menu)
 
-1. [Glossary](#Glossary)
+* [How to update personal details?](#How-to-update-personal-details)
+
+* [How to change password?](#How-to-change-password)
+
+* [How to change info?](#How-to-change-info)
+
+* [How to change plan?](#How-to-change-plan)
+
+* [How to get customer support?](#How-to-get-customer-support)
+
+4. [Data input and output](#Data-input-and-output)
+
+5. [Troubleshooting and FAQs](#Troubleshooting-and-FAQs)
+
+6. [Tips and best practices](#Tips-and-best-practices)
+
+7. [User permissions and security](#User-permissions-and-security)
+
+8. [Support and contact information](#Support-and-contact-information)
+
+9. [Glossary](#Glossary)
 
 # Introduction 
 ## Overview of the software
-The fitness tracker website offers users:
-1. Registration/Login: Create an account or log in.
-1. Dashboard: View summarized fitness data.
-1. Activity Tracking: Log physical activities.
-1. Goal Setting: Set fitness goals and track progress.
-1. Nutrition Tracking: Log food intake and track nutrition.
-1. Workout Plans: Access pre-built routines.
-1. Privacy & Security: Ensure data protection.
-In essence, it's a comprehensive platform to monitor, plan, and optimize your fitness journey.
+The fitness tracker website provides a comprehensive platform for users to monitor, plan, and optimize their fitness journey. Users can create an account or log in, and access a dashboard that summarizes their fitness data. The platform allows for logging physical activities, setting fitness goals, and tracking progress. Additionally, users can log their food intake to track nutrition and access pre-built workout routines. Ensuring data protection is a key feature, prioritizing privacy and security.
 
 ## Purpose of the user guide
 The purpose of a user guide is to:
@@ -58,10 +70,7 @@ The black button on the top left will take you to the Account Page which include
 The 3 dashes on the top right will take you to the navigation menu which includes different sections in website such as Dashboard, Activity Tracker, Nutrition Tracker, Calendar and Profile and Settings.
 
 # Feathers and functionality
-## Detailed explanations of each major feature
-## Step-by-step guide for using specific functions
-### Task-Oriented Documentation
-#### How to login?
+## How to login?
 
 ![image](https://github.com/LanaDarweesh/online-fitness-tracker/assets/163130725/3a9a9e94-4f01-4bb4-b819-4cbd0f9acf6e)
 
@@ -79,7 +88,7 @@ The 3 dashes on the top right will take you to the navigation menu which include
 
 4. When you press submit it will take you to start page.
 
-#### How to sign up?   
+## How to sign up?   
  
 ![image](https://github.com/LanaDarweesh/online-fitness-tracker/assets/163130725/7dd0341a-c252-43c6-83fe-2c7a4c423e1a)
 
@@ -97,7 +106,7 @@ The 3 dashes on the top right will take you to the navigation menu which include
 
 4. When you press submit it will take you to start page.
 
-#### How to add your information?
+## How to add your information?
 
 ![image](https://github.com/LanaDarweesh/online-fitness-tracker/assets/163130725/6f913578-4937-4bc2-82fe-eace911f8b88)
 
@@ -115,7 +124,7 @@ The 3 dashes on the top right will take you to the navigation menu which include
 
 4. When you enter select more details about the plan will appear, if you like the plan add a payment method then press confirm.
  
-#### How to view the account page?
+## How to view the account page?
 
 ![image](https://github.com/LanaDarweesh/online-fitness-tracker/assets/163130725/32e48add-3af7-4d99-ba2f-1ed76141f29a)
 
@@ -125,7 +134,7 @@ The 3 dashes on the top right will take you to the navigation menu which include
 
 2. Then the account page will appear.
 
-#### How to view the menu?
+## How to view the menu?
 
 ![image](https://github.com/LanaDarweesh/online-fitness-tracker/assets/163130725/32e48add-3af7-4d99-ba2f-1ed76141f29a)
 
@@ -135,7 +144,7 @@ The 3 dashes on the top right will take you to the navigation menu which include
 
 2. Then the menu will appear, you can view the dashboard ,activity tracker ,nutrition tracker ,calendar and profile and sittings.
 
-#### How to update personal details?
+## How to update personal details?
 
 ![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/7ce09116-c20c-4cb0-8c1d-ed29b1096c3f)
 
@@ -145,7 +154,7 @@ The 3 dashes on the top right will take you to the navigation menu which include
 
 2. Then click on update personal info. 
 
-#### How to change password?
+## How to change password?
 
 ![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/de8c8dad-b8df-4ccd-a737-66597e3a0632)
 
@@ -155,7 +164,7 @@ The 3 dashes on the top right will take you to the navigation menu which include
 
 2. Then click on change password.
 
-#### How to change info?
+## How to change info?
 
 ![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/5adac95c-84ee-42e5-a3ae-cf87a9eb5a5c)
 
@@ -165,7 +174,7 @@ The 3 dashes on the top right will take you to the navigation menu which include
 
 2. Then click on change info.
 
-#### How to change plan?
+## How to change plan?
 
 ![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/30206bdc-dbb9-499e-93e0-88b8f1360ffc)
 
@@ -175,7 +184,7 @@ The 3 dashes on the top right will take you to the navigation menu which include
 
 2. Then click on change plan.
 
-#### How to get customer support?
+## How to get customer support?
 
 ![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/2168f3a9-d757-4540-8bf4-a6f011c9f214)
 
@@ -268,8 +277,7 @@ Incident Response Plan: Develop an incident response plan outlining procedures f
 * Social Media: Facebook, Twitter, Instagram
 * FAQ: FAQ page link
 
-# Glossary 
-## Definition of key terms and acronyms used in the user guide 
+# Glossary  
 1. Activity Tracker: A device or application that monitors and records fitness-related metrics such as steps taken, distance travelled, calories burned, and heart rate.
 1. Body Mass Index (BMI): A numerical value of a person's weight in relation to their height, used to assess whether they are underweight, normal weight, overweight, or obese.
 1. Calorie: A unit of energy. In nutrition, calories refer to the amount of energy a food provides.

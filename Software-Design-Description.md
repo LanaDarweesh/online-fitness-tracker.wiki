@@ -31,9 +31,9 @@ The layered pattern is a design pattern used in software development to organize
 
 
 ## Interactions
-A well-designed login process ensures a balance between ease of use and security. By following these steps and incorporating robust security measures, the user can create a seamless and secure login experience for users on the website.
+Users add their information to the fitness tracker website by creating an account or logging in, then setting up their profile with personal details like age and weight. They manually log physical activities or sync data from fitness devices, and track nutrition by entering meals. Users also set fitness goals, follow or input workout plans, and sync data from health apps to keep all their information centralized and up-to-date.
 
-![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/11438501-b7d5-46d3-b994-c96292ca99a8)
+![image](https://github.com/HalaSadooq22/Fitness-Tracker/assets/163131202/b9dfaa1b-b0e8-4e32-b8d1-1df1c97cf060)
 
 # Design Patterns and Principles 
 ## Design Patterns
